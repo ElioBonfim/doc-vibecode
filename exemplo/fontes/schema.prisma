@@ -1,0 +1,20 @@
+datasource db {
+  provider = "postgresql"
+  relationMode = "prisma"
+}
+
+model Atendente {
+  id      BigInt   @id
+  pedidos Pedido[]
+  @@map("atendentes")
+}
+
+model Pedido {
+  id          BigInt     @id
+  lojaId      Int        @map("loja_id")
+  clienteId   BigInt     @map("cliente_id")
+  atualizado  DateTime?  @map("atualizado_em")
+  atendenteId BigInt?    @map("atendente_id")
+  atendente   Atendente? @relation(fields: [atendenteId], references: [id])
+  @@map("pedidos")
+}

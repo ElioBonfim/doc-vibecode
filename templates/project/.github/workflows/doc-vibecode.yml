@@ -1,0 +1,21 @@
+name: Documentação do projeto
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: ElioBonfim/doc-vibecode
+          ref: v0.1.0
+          path: .doc-vibecode/local/kit
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@e92bafb6253dcd438e0484186d7669ea7a8ca1cc # v6.4.3
+        with:
+          version: "0.11.28"
+      - run: uv run --locked --python 3.13 --project .doc-vibecode/local/kit python .doc-vibecode/local/kit/run.py check

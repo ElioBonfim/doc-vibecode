@@ -1,0 +1,51 @@
+{
+    "rls": [
+        {
+            "tabela": "atendentes",
+            "forcada": false,
+            "habilitada": false
+        },
+        {
+            "tabela": "clientes",
+            "forcada": false,
+            "habilitada": false
+        },
+        {
+            "tabela": "pedidos",
+            "forcada": false,
+            "habilitada": true
+        }
+    ],
+    "schema": "public",
+    "rotinas": [
+        {
+            "tipo": "f",
+            "assinatura": "public.marcar_atualizacao()",
+            "volatilidade": "v",
+            "security_definer": false
+        }
+    ],
+    "gatilhos": [
+        {
+            "rotina": "public.marcar_atualizacao()",
+            "tabela": "pedidos",
+            "gatilho": "timestamp_pedido",
+            "definicao": "CREATE TRIGGER timestamp_pedido BEFORE UPDATE ON public.pedidos FOR EACH ROW EXECUTE FUNCTION public.marcar_atualizacao()",
+            "habilitacao": "O"
+        }
+    ],
+    "politicas": [
+        {
+            "papeis": [
+                "PUBLIC"
+            ],
+            "tabela": "pedidos",
+            "comando": "SELECT",
+            "politica": "escopo_loja",
+            "permissiva": true,
+            "expressao_check": null,
+            "expressao_using": "(loja_id = (current_setting('app.loja_id'::text, true))::integer)"
+        }
+    ],
+    "schema_visivel": true
+}

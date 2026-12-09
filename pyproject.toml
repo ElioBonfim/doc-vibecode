@@ -1,0 +1,9 @@
+[project]
+name = "doc-vibecode"
+version = "0.1.0"
+description = "Guia e mapa local de projetos para mentorados"
+requires-python = ">=3.11,<3.15"
+dependencies = ["copier==9.19.1", "python-dotenv==1.2.4", "psycopg[binary]>=3.2,<4"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,86 @@
+{
+  "tbls": {
+    "version": "v1.97.0",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/k1LoW/tbls/releases/download/v1.97.0/tbls_v1.97.0_darwin_arm64.zip",
+        "sha256": "b070982d474e84421a2046f45ab67541a0a6df209b2253a7a8f5a6b4b80ad8b9"
+      },
+      "darwin-amd64": {
+        "url": "https://github.com/k1LoW/tbls/releases/download/v1.97.0/tbls_v1.97.0_darwin_amd64.zip",
+        "sha256": "2850623e14a8cbef5557034dee11c24dbb4367dcaf0daf04d816bfcc57bda2d3"
+      },
+      "linux-arm64": {
+        "url": "https://github.com/k1LoW/tbls/releases/download/v1.97.0/tbls_v1.97.0_linux_arm64.tar.gz",
+        "sha256": "5fcb86bd466980785c96b41b3d3cf968ec8f6ebeb715511bb7c0b1eb992c0c31"
+      },
+      "linux-amd64": {
+        "url": "https://github.com/k1LoW/tbls/releases/download/v1.97.0/tbls_v1.97.0_linux_amd64.tar.gz",
+        "sha256": "43c81f408495d9b626d0265a6ebb57c6d1c4a5e072d3eecc3e88825cc6c64e9a"
+      }
+    }
+  },
+  "codegraph": {
+    "version": "v1.6.7",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-arm64.tar.gz",
+        "sha256": "76ed0835ec605ee7c3542325c33af358e53f75db9280eae1eea6636f62f7542e"
+      },
+      "darwin-amd64": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-x64.tar.gz",
+        "sha256": "7948dfea4a74d63bfb68c700091de89dbd372e76c47ba9ce56fecb021afa430e"
+      },
+      "linux-arm64": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-arm64.tar.gz",
+        "sha256": "bc1628a1c1aed58db08976fcbf7f297c9a166b6a112c09ca08c588549c4e4dec"
+      },
+      "linux-amd64": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-x64.tar.gz",
+        "sha256": "55910bef8053997c5ffd0224e87d6543a498f0ad7ac320458fb33df662217a16"
+      }
+    }
+  },
+  "git-cliff": {
+    "version": "v2.14.2",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-aarch64-apple-darwin.tar.gz",
+        "sha256": "a0be97e237d440d34c5e508ec21d070b2c85cbb8be48a46a56f9a4e8bd247f05"
+      },
+      "darwin-amd64": {
+        "url": "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-x86_64-apple-darwin.tar.gz",
+        "sha256": "4e647d2deb152aca1e987f225cf42b080b991dd98f3bce4027ef95446d982ac3"
+      },
+      "linux-arm64": {
+        "url": "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "69e208f6e4baef3a0f9b759d5f44223aa9336b86c691072a3d0c98d35a816e69"
+      },
+      "linux-amd64": {
+        "url": "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "24f397c733add5390fdceee3a2088588ab0d5f944ce00d34cb7029b888cf2db4"
+      }
+    }
+  },
+  "archify": {
+    "version": "v3.3.5",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.5/archify.zip",
+        "sha256": "9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+      },
+      "darwin-amd64": {
+        "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.5/archify.zip",
+        "sha256": "9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+      },
+      "linux-arm64": {
+        "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.5/archify.zip",
+        "sha256": "9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+      },
+      "linux-amd64": {
+        "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.5/archify.zip",
+        "sha256": "9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+on
+pedidos_loja_id_cliente_id_fkey|FOREIGN KEY (loja_id, cliente_id) REFERENCES clientes(loja_id, id)
+escopo_loja|SELECT
+timestamp_pedido|marcar_atualizacao()
+{101}
+{202}

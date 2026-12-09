@@ -1,0 +1,18 @@
+{
+  "schema_version": 1, "diagram_type": "sequence",
+  "meta": {"title":"Consultar pedidos de uma loja","subtitle":"Jornada ilustrativa · política de leitura verificada em PostgreSQL descartável","animation":"trace","viewBox":[1040,740],
+    "views":[{"id":"uso","label":"Abrir a tela","focus":["seller","web","edge"],"note":"O vendedor abre Pedidos. A tela chama a função de consulta."},{"id":"leitura","label":"Ler com RLS","focus":["edge","db"],"note":"Na demonstração SQL, um papel sem bypass lê somente a loja definida na transação."}]},
+  "participants":[
+    {"id":"seller","type":"external","label":"Vendedor","sublabel":"perfil da jornada"},
+    {"id":"web","type":"frontend","label":"Pedidos","sublabel":"tela ilustrativa"},
+    {"id":"edge","type":"backend","label":"Função Edge","sublabel":"listar-pedidos"},
+    {"id":"db","type":"database","label":"PostgreSQL","sublabel":"política escopo_loja"}],
+  "messages":[
+    {"id":"abrir","from":"seller","to":"web","y":185,"label":"abrir pedidos","variant":"default"},
+    {"id":"consultar","from":"web","to":"edge","y":238,"label":"listar pedidos","variant":"emphasis"},
+    {"id":"ler","from":"edge","to":"db","y":296,"label":"consulta da loja","variant":"default"},
+    {"id":"linhas","from":"db","to":"edge","y":352,"label":"pedidos visíveis","variant":"return"},
+    {"id":"resultado","from":"edge","to":"web","y":409,"label":"resultado","variant":"return"},
+    {"id":"mostrar","from":"web","to":"seller","y":465,"label":"mostrar pedidos","variant":"return"}],
+  "cards":[{"dot":"emerald","title":"Verificado","items":["Consulta como leitor para duas lojas na base de teste."]},{"dot":"orange","title":"Ilustrativo","items":["Tela e Edge Function representam a jornada proposta."]}]
+}

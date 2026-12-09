@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+here=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+version=$(cat "$here/release")
+case "$version" in *[!a-zA-Z0-9._-]*|'') echo 'Versão do kit inválida.' >&2; exit 1;; esac
+kit=${DOC_VIBECODE_KIT:-${XDG_DATA_HOME:-"$HOME/.local/share"}/doc-vibecode/versions/$version}
+if [ ! -x "$kit/.venv/bin/python" ]; then
+  echo 'Cole o prompt do README no chat deste projeto para preparar o kit neste computador.' >&2
+  exit 1
+fi
+exec "$kit/.venv/bin/python" "$kit/run.py" --project "$here/.." "$@"
